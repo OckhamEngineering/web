@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Ockham Engineering</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ockham Engineering LLC</title>
+    
+    <link rel="icon" type="image/png" href="images/Simple Logo.png">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-grid">
+            <nav class="nav-left">
+                <ul>
+                    <li><a href="projects.html">PROJECTS/UPDATES</a></li>
+                    <li><a href="gallery.html" class="active">GALLERY</a></li>
+                </ul>
+            </nav>
+
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="images/Logo - Full Name.png" alt="Ockham Engineering LLC" class="logo">
+                </a>
+            </div>
+
+            <nav class="nav-right">
+                <ul>
+                    <li class="dropdown">
+                        <a href="services.html" class="dropdown-toggle">SERVICES <i class="fa-solid fa-chevron-down dropdown-arrow"></i></a>
+                       <ul class="dropdown-menu">
+                <li><a href="design.html?service=design">Design and Evaluation</a></li>
+                <li><a href="scan.html?service=scanning">3D Scanning</a></li>
+                <li><a href="make.html?service=manufacturing">Manufacturing</a></li>
+            </ul>
+                    </li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="store.html">STORE</a></li>
+                    <li>
+                        <a href="https://instagram.com/ockhamengineering" target="_blank" class="instagram-icon" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="gallery-section">
+        <div class="container">
+            <h1 class="gallery-title">Project Gallery</h1>
+            
+            <div class="gallery-grid">
+                
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="images/carbon bracket 1.png" alt="3D Hull Scan Process" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <div class="overlay-text">
+                            <h3>Carbon Display Bracket</h3>
+                            <p>Carbon bracket for holding x3 Garmin GNX-120 displays.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="images/strut end.jpg" alt="3D Hull Scan Process" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <div class="overlay-text">
+                            <h3>Reaching Strut Stemball</h3>
+                            <p>Nitronic 50 stemball.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="images/gallery3.jpg" alt="Carbon Fiber Rig Setup" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <div class="overlay-text">
+                            <h3>Rig Optimization</h3>
+                            <p>Analyzing aerodynamic loads to tune the mast profile and bend characteristics.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="images/gallery4.jpg" alt="Custom Rudder Design" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <div class="overlay-text">
+                            <h3>Foil Engineering</h3>
+                            <p>Custom structural design for high-aspect rudders and lifting foils.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="images/gallery5.jpg" alt="Maxi Yacht Race Campaign" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <div class="overlay-text">
+                            <h3>On-Water Testing</h3>
+                            <p>Real-time data logging and validation of custom optimization profiles.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="images/gallery6.jpg" alt="Deck Hardware Placement" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <div class="overlay-text">
+                            <h3>Hardware Layout</h3>
+                            <p>Ergonomic upgrades to optimize deck machinery and line transitions.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="images/gallery7.jpg" alt="Finite Element Analysis" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <div class="overlay-text">
+                            <h3>Structural FEA</h3>
+                            <p>Stress-testing internal composite components against ocean loads.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="images/gallery8.jpg" alt="TP52 optimization project" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <div class="overlay-text">
+                            <h3>TP52 Race Calibration</h3>
+                            <p>Adjusting rating and stability parameters for Grand Prix match racing.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="images/gallery9.jpg" alt="Custom Sail Design Layout" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <div class="overlay-text">
+                            <h3>Mainsail Planform Integration</h3>
+                            <p>Interfacing sail designs cleanly with carbon rig specifications.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo-container">
+                <a href="https://instagram.com/ockhamengineering" target="_blank" aria-label="Ockham Instagram">
+                    <img src="images/Simple Logo.png" alt="Ockham Engineering Logo Link" class="footer-logo">
+                </a>
+            </div>
+
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="projects.html">PROJECTS/UPDATES</a></li>
+                    <li><a href="gallery.html">GALLERY</a></li>
+                    <li><a href="services.html">SERVICES</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="store.html">STORE</a></li>
+                </ul>
+            </nav>
+
+            <div class="copyright">
+                <p>&copy; 2023 Ockham Engineering LLC</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="galleryLightbox" class="lightbox-modal">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        
+        <div class="lightbox-frame">
+            <img id="lightboxImg" src="" alt="Enlarged view">
+            
+            <div class="lightbox-caption">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxDesc"></p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openLightbox(element) {
+            var modal = document.getElementById("galleryLightbox");
+            var img = element.querySelector(".gallery-img");
+            var title = element.querySelector(".overlay-text h3");
+            var desc = element.querySelector(".overlay-text p");
+            
+            document.getElementById("lightboxImg").src = img.src;
+            document.getElementById("lightboxTitle").innerHTML = title.innerHTML;
+            document.getElementById("lightboxDesc").innerHTML = desc.innerHTML;
+            
+            modal.classList.add("active");
+        }
+
+        function closeLightbox() {
+            document.getElementById("galleryLightbox").classList.remove("active");
+        }
+
+        // Close instantly if user clicks outside the core blue parameter frame
+        window.onclick = function(event) {
+            var modal = document.getElementById("galleryLightbox");
+            if (event.target == modal) {
+                closeLightbox();
+            }
+        }
+    </script>
+
+</body>
+</html>
