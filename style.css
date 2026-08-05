@@ -443,7 +443,7 @@ header, .header-stack, .main-nav {
 
 .showcase-card {
     background-color: #ffffff;
-    border-radius: 6px;
+    border-radius: 10px;
     overflow: hidden;
     border: 1px solid #eef2f6;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
@@ -461,7 +461,7 @@ header, .header-stack, .main-nav {
 .showcase-img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
 }
 
 .showcase-details {

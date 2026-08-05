@@ -75,6 +75,64 @@
                 <div class="slides-wrapper">
                     <!-- Slide 1 -->
                     <div class="project-slide visible">
+                        <img src="images/j45 1.png" alt="Initial structural 3D scan data mesh alignment">
+                        <div class="slide-caption">01 // Final Part Installed</div>
+                    </div>
+                    
+                    <!-- Slide 2 -->
+                    <div class="project-slide">
+                        <img src="images/j45 5.jpg" alt="Parametric CAD geometry reconstruction processing">
+                        <div class="slide-caption">02 // 3D Scanning</div>
+                    </div>
+                    
+                    <!-- Slide 3 -->
+                    <div class="project-slide">
+                        <img src="images/j45 2.jpg" alt="Finished machined aluminum custom engine component production ready">
+                        <div class="slide-caption">03 // 3D Printed End Use Part</div>
+                    </div>
+                </div>
+
+                <!-- Navigation Elements -->
+                <button class="nav-arrow prev-arrow" aria-label="Previous Slide" onclick="moveSlide(this, -1)">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button class="nav-arrow next-arrow" aria-label="Next Slide" onclick="moveSlide(this, 1)">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+                <!-- Track Indicators -->
+                <div class="track-dots">
+                    <span class="indicator-dot active" onclick="jumpToSlide(this, 0)"></span>
+                    <span class="indicator-dot" onclick="jumpToSlide(this, 1)"></span>
+                    <span class="indicator-dot" onclick="jumpToSlide(this, 2)"></span>
+                </div>
+            </div>
+
+            <!-- Content Area -->
+            <div class="blog-card-body">
+                <div class="blog-card-meta">
+                    <span class="meta-item"><i class="fa-regular fa-calendar"></i> July 2026</span>
+                    <span class="meta-item"></i> Hardware</span>
+                </div>
+                
+                <h2 class="blog-card-title">J45 Front Hatch Bezel</h2>
+                
+                <div class="blog-card-text">
+                    <p>Custom bow hatch modification for a J/45. The primary objective was to replace the standard hatch surround—which featured an integrated screen and blackout shade—with a smooth, low-profile bezel designed to eliminate snag points during kite hoists and drops.</p>
+		    <p>By leveraging 3D scanning to create a custom 3D-printed part, the design and manufacturing were completed remotely with guaranteed precise fitment.<p>
+                </div>
+            </div>
+
+        </article>
+
+ <!-- Blog Post Card Component -->
+        <article class="blog-card">
+            
+            <!-- Dynamic Image Slideshow Module -->
+            <div class="blog-slideshow" data-current-slide="0">
+                <div class="slides-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="project-slide visible">
                         <img src="images/tp52 sprit 1.jpg" alt="Initial structural 3D scan data mesh alignment">
                         <div class="slide-caption">01 // Final Parts Assembled</div>
                     </div>
@@ -124,6 +182,7 @@
             </div>
 
         </article>
+
 
     </main>
 
