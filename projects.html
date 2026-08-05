@@ -3,157 +3,142 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects & Updates - Ockham Engineering</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ockham Engineering LLC</title>
+    <title>Projects - Ockham Engineering LLC</title>
     
+    <!-- Favicon -->
     <link rel="icon" type="image/png" href="images/Simple Logo.png">
     
+    <!-- External Fonts and Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Unified Site Layout Styles and Project Specific Overrides -->
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="projects.css">
 </head>
 <body>
 
+    <!-- ============================================ -->
+    <!-- HEADER & NAVIGATION                          -->
+    <!-- ============================================ -->
     <header>
-        <div class="container header-grid">
-            <nav class="nav-left">
-                <ul>
-                    <li><a href="projects.html" class="active">PROJECTS/UPDATES</a></li>
-                    <li><a href="gallery.html">GALLERY</a></li>
-                </ul>
-            </nav>
-
+        <div class="container header-stack">
+            
+            <!-- Top Row: Center Logo -->
             <div class="logo-container">
                 <a href="index.html">
                     <img src="images/Logo - Full Name.png" alt="Ockham Engineering LLC" class="logo">
                 </a>
             </div>
 
-            <nav class="nav-right">
+            <!-- Bottom Row: Unified Navigation Links -->
+            <nav class="main-nav">
                 <ul>
+                    <li><a href="projects.html" class="active">UPDATES</a></li>
+                    <li><a href="gallery.html">PROJECTS</a></li>
+                    
+                    <!-- Services Dropdown Menu -->
                     <li class="dropdown">
                         <a href="services.html" class="dropdown-toggle">SERVICES <i class="fa-solid fa-chevron-down dropdown-arrow"></i></a>
                         <ul class="dropdown-menu">
-                <li><a href="design.html?service=design">Design and Evaluation</a></li>
-                <li><a href="scan.html?service=scanning">3D Scanning</a></li>
-                <li><a href="make.html?service=manufacturing">Manufacturing</a></li>
-            </ul>
+                            <li><a href="design.html?service=design">Design and Evaluation</a></li>
+                            <li><a href="scan.html?service=scanning">3D Scanning</a></li>
+                            <li><a href="make.html?service=manufacturing">Manufacturing</a></li>
+                        </ul>
                     </li>
+                    
                     <li><a href="about.html">ABOUT</a></li>
                     <li><a href="store.html">STORE</a></li>
+                    
+                    <!-- Social Media Link -->
                     <li>
-                        <a href="https://instagram.com/ockhamengineering" target="_blank" class="instagram-icon" aria-label="Instagram">
+                        <a href="https://instagram.com/ockhamengineering" target="_blank" rel="noopener noreferrer" class="instagram-icon" aria-label="Instagram">
                             <i class="fab fa-instagram"></i>
                         </a>
                     </li>
                 </ul>
             </nav>
+
         </div>
     </header>
 
-    <main class="projects-section">
-        <div class="container container-narrow">
-            <h1 class="projects-title">Projects & Updates</h1>
+    <!-- ============================================ -->
+    <!-- SELF-CONTAINED PROJECT FEED                  -->
+    <!-- ============================================ -->
+    <main class="projects-container">
+        
+        <!-- Blog Post Card Component -->
+        <article class="blog-card">
             
-<section class="projects-section">
-    <div class="container">
-        <div class="projects-feed">
-
-                <article class="project-card">
-                    <div class="project-image-wrapper">
-                        <img src="images/project-tp52.jpg" alt="TP52 Keel and Bulb Optimization" class="project-img">
+            <!-- Dynamic Image Slideshow Module -->
+            <div class="blog-slideshow" data-current-slide="0">
+                <div class="slides-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="project-slide visible">
+                        <img src="images/tp52 sprit 1.jpg" alt="Initial structural 3D scan data mesh alignment">
+                        <div class="slide-caption">01 // Final Parts Assembled</div>
                     </div>
-                    <div class="project-meta">
-                        <span class="project-tag">Design & Evaluation</span>
-                        <span class="project-date">June 2026</span>
+                    
+                    <!-- Slide 2 -->
+                    <div class="project-slide">
+                        <img src="images/tp52 sprit 2.jpg" alt="Parametric CAD geometry reconstruction processing">
+                        <div class="slide-caption">02 // New Outboard End Fitting</div>
                     </div>
-                    <h2>TP52 Bulb and Keel Profile Optimization</h2>
-                    <p>
-                        Completed a comprehensive hydrodynamic overhaul for a prominent East Coast TP52 program. Utilizing transient Computational Fluid Dynamics (CFD), we re-evaluated the existing bulb geometry to minimize induced drag during high-angle leeway conditions. The newly machined profile yielded a calculated 1.8% reduction in total underwater resistance, translating to immediate speed-to-target improvements during early season testing.
-                    </p>
-                </article>
-
-            <div class="project-card">
-                <div class="project-slider-wrapper">
-                    <div class="project-slides-track">
-                        <img src="images/project1-a.jpg" alt="Project Phase 1" class="project-slide-img active">
-                        <img src="images/project1-b.jpg" alt="Project Phase 2" class="project-slide-img">
-                        <img src="images/project1-c.jpg" alt="Project Phase 3" class="project-slide-img">
+                    
+                    <!-- Slide 3 -->
+                    <div class="project-slide">
+                        <img src="images/tp52 sprit 3.jpg" alt="Finished machined aluminum custom engine component production ready">
+                        <div class="slide-caption">03 // 3D Printed Test Part</div>
                     </div>
-                    <button class="proj-nav-btn prev-btn" onclick="moveProjectSlide(this, -1)">&#10094;</button>
-                    <button class="proj-nav-btn next-btn" onclick="moveProjectSlide(this, 1)">&#10095;</button>
                 </div>
 
-                <div class="project-meta">
-                    <span class="project-tag">Marine Scan</span>
-                    <span class="project-date">July 2026</span>
+                <!-- Navigation Elements -->
+                <button class="nav-arrow prev-arrow" aria-label="Previous Slide" onclick="moveSlide(this, -1)">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button class="nav-arrow next-arrow" aria-label="Next Slide" onclick="moveSlide(this, 1)">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+                <!-- Track Indicators -->
+                <div class="track-dots">
+                    <span class="indicator-dot active" onclick="jumpToSlide(this, 0)"></span>
+                    <span class="indicator-dot" onclick="jumpToSlide(this, 1)"></span>
+                    <span class="indicator-dot" onclick="jumpToSlide(this, 2)"></span>
                 </div>
-                <h2>Grand Prix Hull Laser Metrology</h2>
-                <p>Complete 3D coordinate scanning execution to verify manufacturing tooling tolerances on an optimization workflow overhaul.</p>
             </div>
 
-            <div class="project-card">
-                <div class="project-slider-wrapper">
-                    <div class="project-slides-track">
-                        <img src="images/tp52 sprit 1.jpg" alt="Composite Assembly 1" class="project-slide-img active">
-                        <img src="images/tp52 sprit 2.jpg" alt="Composite Assembly 2" class="project-slide-img">
-                    </div>
-                    <button class="proj-nav-btn prev-btn" onclick="moveProjectSlide(this, -1)">&#10094;</button>
-                    <button class="proj-nav-btn next-btn" onclick="moveProjectSlide(this, 1)">&#10095;</button>
+            <!-- Content Area -->
+            <div class="blog-card-body">
+                <div class="blog-card-meta">
+                    <span class="meta-item"><i class="fa-regular fa-calendar"></i> Jan 2026</span>
+                    <span class="meta-item"></i> Hardware</span>
                 </div>
-
-                <div class="project-meta">
-                    <span class="project-tag">Hardware</span>
-                    <span class="project-date">Jan 2026</span>
+                
+                <h2 class="blog-card-title">TP52 Meanie Bowsprit Upgrade</h2>
+                
+                <div class="blog-card-text">
+                    <p>Latest project for the TP52 Meanie out of the bay area. A new boat for the team they are trying to get everything up to speed and to their liking. Our part of the project was to help clean up the sprit on the boat. The goal was to re use the existing carbon strut and replace only needed hardware. Supplied to the boat was a new sprit OBE fitting, a rod bobstay with turnbuckle and evaluation of adding a sholder to the sprit strut.</p>
+		    <p>During this project we heavily utilized 3D printing to confirm fitment before manufacturing the final parts.<p>
                 </div>
-                <h2>TP52 Meanie Bowsprit Upgrade</h2>
-                <p>Latest project for the TP52 Meanie out of the bay area. A new boat for the team they are trying to get everything up to speed and to their liking. Our part of the project was to help clean up the sprit on the boat. The goal was to re use the existing carbon strut and replace only needed hardware. Supplied to the boat was a new sprit OBE fitting, a rod bobstay with turnbuckle and evaluation of adding a sholder to the strut.</p>
             </div>
 
-        </div>
-    </div>
-</section>
+        </article>
 
-<script>
-function moveProjectSlide(buttonElement, direction) {
-    // Find the track localized inside this specific card element
-    const wrapper = buttonElement.closest('.project-slider-wrapper');
-    const slides = wrapper.querySelectorAll('.project-slide-img');
-    
-    let currentIndex = 0;
-    
-    // Locate which photo is currently active
-    slides.forEach((slide, index) => {
-        if (slide.classList.contains('active')) {
-            currentIndex = index;
-            slide.classList.remove('active');
-        }
-    });
-
-    // Calculate the target index loop limits
-    let newIndex = currentIndex + direction;
-    if (newIndex >= slides.length) { newIndex = 0; }
-    if (newIndex < 0) { newIndex = slides.length - 1; }
-
-    // Toggle visibility states
-    slides[newIndex].classList.add('active');
-}
-</script>
-
-            </div>
-        </div>
     </main>
 
+    <!-- ============================================ -->
+    <!-- SITE FOOTER                                  -->
+    <!-- ============================================ -->
     <footer>
         <div class="container footer-content">
+            
             <div class="footer-logo-container">
-                <a href="https://instagram.com/ockhamengineering" target="_blank" aria-label="Ockham Instagram">
+                <a href="https://instagram.com/ockhamengineering" target="_blank" rel="noopener noreferrer" aria-label="Ockham Instagram">
                     <img src="images/Simple Logo.png" alt="Ockham Engineering Logo Link" class="footer-logo">
                 </a>
             </div>
+
             <nav class="footer-nav">
                 <ul>
                     <li><a href="projects.html">PROJECTS/UPDATES</a></li>
@@ -163,11 +148,42 @@ function moveProjectSlide(buttonElement, direction) {
                     <li><a href="store.html">STORE</a></li>
                 </ul>
             </nav>
+
             <div class="copyright">
-                <p>&copy; 2023 Ockham Engineering LLC</p>
+                <p>&copy; 2026 Ockham Engineering LLC</p>
             </div>
+            
         </div>
     </footer>
 
+    <!-- Multi-Instance Slider Controller Logic -->
+    <script>
+        function moveSlide(button, direction) {
+            const slider = button.closest('.blog-slideshow');
+            let index = parseInt(slider.getAttribute('data-current-slide')) + direction;
+            renderSliderPosition(slider, index);
+        }
+
+        function jumpToSlide(dot, index) {
+            const slider = dot.closest('.blog-slideshow');
+            renderSliderPosition(slider, index);
+        }
+
+        function renderSliderPosition(slider, targetIndex) {
+            const slides = slider.querySelectorAll('.project-slide');
+            const dots = slider.querySelectorAll('.indicator-dot');
+            
+            if (targetIndex >= slides.length) targetIndex = 0;
+            if (targetIndex < 0) targetIndex = slides.length - 1;
+            
+            slider.setAttribute('data-current-slide', targetIndex);
+            
+            slides.forEach(slide => slide.classList.remove('visible'));
+            dots.forEach(dot => dot.classList.remove('active'));
+            
+            slides[targetIndex].classList.add('visible');
+            if (dots[targetIndex]) dots[targetIndex].classList.add('active');
+        }
+    </script>
 </body>
 </html>

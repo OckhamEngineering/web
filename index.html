@@ -3,49 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ockham Engineering</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ockham Engineering LLC</title>
     
+    <!-- Favicon -->
     <link rel="icon" type="image/png" href="images/Simple Logo.png">
     
+    <!-- External Fonts and Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <!-- ============================================ -->
+    <!-- HEADER & NAVIGATION                          -->
+    <!-- ============================================ -->
     <header>
-        <div class="container header-grid">
+        <div class="container header-stack">
             
-            <nav class="nav-left">
-                <ul>
-                    <li><a href="projects.html">PROJECTS/UPDATES</a></li>
-                    <li><a href="gallery.html">GALLERY</a></li>
-                </ul>
-            </nav>
-
+            <!-- Top Row: Center Logo -->
             <div class="logo-container">
                 <a href="index.html">
                     <img src="images/Logo - Full Name.png" alt="Ockham Engineering LLC" class="logo">
                 </a>
             </div>
 
-            <nav class="nav-right">
+            <!-- Bottom Row: Unified Navigation Links -->
+            <nav class="main-nav">
                 <ul>
-		    <li class="dropdown">
-            <a href="services.html" class="dropdown-toggle">SERVICES <i class="fa-solid fa-chevron-down dropdown-arrow"></i></a>
-            <ul class="dropdown-menu">
-                <li><a href="design.html?service=design">Design and Evaluation</a></li>
-                <li><a href="scan.html?service=scanning">3D Scanning</a></li>
-                <li><a href="make.html?service=manufacturing">Manufacturing</a></li>
-            </ul>
+                    <li><a href="projects.html">UPDATES</a></li>
+                    <li><a href="gallery.html">PROJECTS</a></li>
+                    
+                    <!-- Services Dropdown Menu -->
+                    <li class="dropdown">
+                        <a href="services.html" class="dropdown-toggle">SERVICES <i class="fa-solid fa-chevron-down dropdown-arrow"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="design.html?service=design">Design and Evaluation</a></li>
+                            <li><a href="scan.html?service=scanning">3D Scanning</a></li>
+                            <li><a href="make.html?service=manufacturing">Manufacturing</a></li>
+                        </ul>
+                    </li>
+                    
                     <li><a href="about.html">ABOUT</a></li>
                     <li><a href="store.html">STORE</a></li>
+                    
+                    <!-- Social Media Link -->
                     <li>
-                        <a href="https://instagram.com/ockhamengineering" target="_blank" class="instagram-icon" aria-label="Instagram">
+                        <a href="https://instagram.com/ockhamengineering" target="_blank" rel="noopener noreferrer" class="instagram-icon" aria-label="Instagram">
                             <i class="fab fa-instagram"></i>
                         </a>
                     </li>
@@ -55,101 +61,133 @@
         </div>
     </header>
 
-
+    <!-- ============================================ -->
+    <!-- MAIN INTRO & SLIDESHOW SECTION               -->
+    <!-- ============================================ -->
     <section class="intro-section">
         <div class="container container-narrow">
+            
+            <!-- Intro Copy -->
             <h2>Custom Engineering Solutions</h2>
             <p>
                 Engineering the competitive edge. We design, evaluate, and manufacture high-performance sailboat hardware by finding the simplest, most powerful solutions to complex maritime challenges.
             </p>
-	    <a href="inquiry.html" class="btn-inquire">INQUIRE NOW</a>
+            <a href="inquiry.html" class="btn-inquire">INQUIRE NOW</a>
 
-<div class="slideshow-container">
-    
-    <div class="mySlides fade">
-        <img src="images/J45 Sprit.jpg" alt="Ockham Marine Engineering Analysis">
-    </div>
+            <!-- Image Slideshow Component -->
+            <div class="slideshow-container">
+                
+                <!-- Individual Slides -->
+                <div class="mySlides fade">
+                    <img src="images/J45 Sprit.jpg" alt="Ockham Marine Engineering Analysis">
+                </div>
 
-    <div class="mySlides fade">
-        <img src="images/Reaching Strut.jpg" alt="High-Performance Racing Yacht Hull Scan">
-    </div>
+                <div class="mySlides fade">
+                    <img src="images/Reaching Strut.jpg" alt="High-Performance Racing Yacht Hull Scan">
+                </div>
 
-    <div class="mySlides fade">
-        <img src="images/j125 tang.jpg" alt="Custom Composite Part Manufacturing">
-    </div>
+                <div class="mySlides fade">
+                    <img src="images/j125 tang.jpg" alt="Custom Composite Part Manufacturing">
+                </div>
 
-    <div class="mySlides fade">
-        <img src="images/bob hanger.jpg" alt="On-Water Telemetry Calibration">
-    </div>
+                <div class="mySlides fade">
+                    <img src="images/bob hanger.jpg" alt="On-Water Telemetry Calibration">
+                </div>
 
-    <a class="prev-slide" onclick="plusSlides(-1)" aria-label="Previous Slide">&#10094;</a>
-    <a class="next-slide" onclick="plusSlides(1)" aria-label="Next Slide">&#10095;</a>
+                <!-- Manual Navigation Paddles -->
+                <a class="prev-slide" onclick="plusSlides(-1)" aria-label="Previous Slide">&#10094;</a>
+                <a class="next-slide" onclick="plusSlides(1)" aria-label="Next Slide">&#10095;</a>
 
-    <div class="slideshow-indicators">
-        <span class="slide-dot" onclick="currentSlide(1)"></span>
-        <span class="slide-dot" onclick="currentSlide(2)"></span>
-        <span class="slide-dot" onclick="currentSlide(3)"></span>
-        <span class="slide-dot" onclick="currentSlide(4)"></span>
-    </div>
-</div>
+                <!-- Slideshow Indicators (Dots) -->
+                <div class="slideshow-indicators">
+                    <span class="slide-dot" onclick="currentSlide(1)"></span>
+                    <span class="slide-dot" onclick="currentSlide(2)"></span>
+                    <span class="slide-dot" onclick="currentSlide(3)"></span>
+                    <span class="slide-dot" onclick="currentSlide(4)"></span>
+                </div>
+            </div>
 
-<script>
-    let slideIndex = 0;
-    let slideTimer;
-    showSlidesAuto(); // Initialize auto rotation
+            <!-- Javascript for Slideshow Mechanics -->
+            <script>
+                let slideIndex = 0;
+                let slideTimer;
+                
+                // Initialize the automatic rotation on page load
+                showSlidesAuto(); 
 
-    function showSlidesAuto() {
-        let i;
-        let slides = document.getElementsByClassName("mySlides");
-        let dots = document.getElementsByClassName("slide-dot");
-        for (i = 0; i < slides.length; i++) {
-            slides[i].style.display = "none";  
-        }
-        slideIndex++;
-        if (slideIndex > slides.length) {slideIndex = 1}    
-        for (i = 0; i < dots.length; i++) {
-            dots[i].className = dots[i].className.replace(" active-dot", "");
-        }
-        // FIXED: Removed the duplicate ".style" selector that caused the white screen freeze
-        slides[slideIndex-1].style.display = "block";  
-        dots[slideIndex-1].className += " active-dot";
-        slideTimer = setTimeout(showSlidesAuto, 5000); 
-    }
+                function showSlidesAuto() {
+                    let slides = document.getElementsByClassName("mySlides");
+                    let dots = document.getElementsByClassName("slide-dot");
+                    
+                    // Hide all slides initially
+                    for (let i = 0; i < slides.length; i++) {
+                        slides[i].style.display = "none";  
+                    }
+                    
+                    slideIndex++;
+                    
+                    // Reset to the first slide if at the end
+                    if (slideIndex > slides.length) { slideIndex = 1; }  
+                    
+                    // Remove the 'active-dot' class from all indicators
+                    for (let i = 0; i < dots.length; i++) {
+                        dots[i].className = dots[i].className.replace(" active-dot", "");
+                    }
+                    
+                    // Display the current slide and highlight its corresponding dot
+                    slides[slideIndex - 1].style.display = "block";  
+                    dots[slideIndex - 1].className += " active-dot";
+                    
+                    // Set the timer for the next slide rotation (5000ms = 5 seconds)
+                    slideTimer = setTimeout(showSlidesAuto, 5000); 
+                }
 
-    function plusSlides(n) {
-        clearTimeout(slideTimer); 
-        showSlidesManual(slideIndex += n);
-    }
+                // Handler for clicking the previous/next arrows
+                function plusSlides(n) {
+                    clearTimeout(slideTimer); // Pause the auto-rotation when manually clicking
+                    showSlidesManual(slideIndex += n);
+                }
 
-    function currentSlide(n) {
-        clearTimeout(slideTimer);
-        showSlidesManual(slideIndex = n);
-    }
+                // Handler for clicking a specific indicator dot
+                function currentSlide(n) {
+                    clearTimeout(slideTimer); // Pause the auto-rotation
+                    showSlidesManual(slideIndex = n);
+                }
 
-    function showSlidesManual(n) {
-        let i;
-        let slides = document.getElementsByClassName("mySlides");
-        let dots = document.getElementsByClassName("slide-dot");
-        if (n > slides.length) {slideIndex = 1}    
-        if (n < 1) {slideIndex = slides.length}
-        for (i = 0; i < slides.length; i++) {
-            slides[i].style.display = "none";  
-        }
-        for (i = 0; i < dots.length; i++) {
-            dots[i].className = dots[i].className.replace(" active-dot", "");
-        }
-        slides[slideIndex-1].style.display = "block";  
-        dots[slideIndex-1].className += " active-dot";
-        slideTimer = setTimeout(showSlidesAuto, 5000); 
-    }
-</script>        </div>
+                // Manual slide change logic
+                function showSlidesManual(n) {
+                    let slides = document.getElementsByClassName("mySlides");
+                    let dots = document.getElementsByClassName("slide-dot");
+                    
+                    // Wrap-around logic for bounds
+                    if (n > slides.length) { slideIndex = 1; }    
+                    if (n < 1) { slideIndex = slides.length; }
+                    
+                    // Hide all slides and reset dots
+                    for (let i = 0; i < slides.length; i++) {
+                        slides[i].style.display = "none";  
+                    }
+                    for (let i = 0; i < dots.length; i++) {
+                        dots[i].className = dots[i].className.replace(" active-dot", "");
+                    }
+                    
+                    // Show the targeted slide and resume the auto-rotation timer
+                    slides[slideIndex - 1].style.display = "block";  
+                    dots[slideIndex - 1].className += " active-dot";
+                    slideTimer = setTimeout(showSlidesAuto, 5000); 
+                }
+            </script>
+        </div>
     </section>
 
+    <!-- ============================================ -->
+    <!-- SITE FOOTER                                  -->
+    <!-- ============================================ -->
     <footer>
         <div class="container footer-content">
             
             <div class="footer-logo-container">
-                <a href="https://instagram.com/ockhamengineering" target="_blank" aria-label="Ockham Instagram">
+                <a href="https://instagram.com/ockhamengineering" target="_blank" rel="noopener noreferrer" aria-label="Ockham Instagram">
                     <img src="images/Simple Logo.png" alt="Ockham Engineering Logo Link" class="footer-logo">
                 </a>
             </div>
@@ -158,7 +196,7 @@
                 <ul>
                     <li><a href="projects.html">PROJECTS/UPDATES</a></li>
                     <li><a href="gallery.html">GALLERY</a></li>
-		    <li><a href="services.html">SERVICES</a></li>
+                    <li><a href="services.html">SERVICES</a></li>
                     <li><a href="about.html">ABOUT</a></li>
                     <li><a href="store.html">STORE</a></li>
                 </ul>
@@ -167,10 +205,9 @@
             <div class="copyright">
                 <p>&copy; 2023 Ockham Engineering LLC</p>
             </div>
+            
         </div>
-    </section>
+    </footer>
 
-    <section class="hero">
-        </section>
 </body>
 </html>
